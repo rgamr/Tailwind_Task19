@@ -1,0 +1,1009 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Bookli-Book your</title>
+
+    <!-- wow css  -->
+    <link rel="stylesheet" href="CSS/wow.min.css" />
+
+    <!-- animate css -->
+    <link rel="stylesheet" href="CSS/animate.min.css" />
+
+    <!-- fontawesome css -->
+    <link rel="stylesheet" href="CSS/all.min.css" />
+    <!-- flowbite css -->
+    <link rel="stylesheet" href="CSS/flowbite.min.css" />
+    <!-- tailwind js -->
+    <script src="JS/browser@4.js"></script>
+    <!-- stylesheet css -->
+    <link rel="stylesheet" href="CSS/style.css" />
+  </head>
+
+  <body>
+
+    <!-- start navbar home section -->
+    <!-- flowbite navbar component -->
+
+    <nav
+      class="bg-white fixed w-full z-20 top-0 start-0 border-b border-gray-200 fixed-top z-100000"
+    >
+      <div
+        class="max-w-screen-xl flex flex-wrap items-center justify-between m-auto px-4 md:px-8 md:h-[80px] py-4 md:py-0"
+      >
+        <a
+          href="index.html"
+          class="flex items-center space-x-3 rtl:space-x-reverse"
+        >
+          <img src="img/logo.png" class="h-7" alt="Flowbite Logo" />
+          <span
+            class="self-center text-2xl text-gray-900 font-extrabold whitespace-nowrap tracking-wide"
+            >Bookli</span
+          >
+        </a>
+        <button
+          data-collapse-toggle="navbar-default"
+          type="button"
+          class="inline-flex items-center p-2 w-10 h-10 justify-center text-sm text-gray-500 rounded-lg md:hidden hover:bg-gray-100 focus:outline-none focus:ring-2 focus:ring-gray-200"
+          aria-controls="navbar-default"
+          aria-expanded="false"
+        >
+          <span class="sr-only">Open main menu</span>
+          <svg
+            class="w-6 h-6"
+            aria-hidden="true"
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            fill="none"
+            viewBox="0 0 24 24"
+          >
+            <path
+              stroke="currentColor"
+              stroke-linecap="round"
+              stroke-width="2"
+              d="M5 7h14M5 12h14M5 17h14"
+            />
+          </svg>
+        </button>
+        <div
+          class="hidden w-full md:block md:w-auto h-full"
+          id="navbar-default"
+        >
+          <ul
+            class="font-medium flex flex-col md:flex-row h-full mt-4 md:mt-0 bg-gray-50 md:bg-transparent border border-gray-100 md:border-0 rounded-lg md:rounded-none"
+          >
+            <li class="md:h-full md:border-l border-gray-200">
+              <a
+                href="#"
+                class="nav-item block md:flex items-center md:h-full py-3 px-4 md:px-8 text-gray-800 text-[11px] font-bold uppercase tracking-widest"
+                aria-current="page"
+                >Home</a
+              >
+            </li>
+            <li class="md:h-full md:border-l border-gray-200">
+              <a
+                href="#Portfolio"
+                class="nav-item block md:flex items-center md:h-full py-3 px-4 md:px-8 text-gray-800 text-[11px] font-bold uppercase tracking-widest"
+                >Portfolio</a
+              >
+            </li>
+            <li class="md:h-full md:border-l border-gray-200">
+              <a
+                href="#Blog"
+                class="nav-item block md:flex items-center md:h-full py-3 px-4 md:px-8 text-gray-800 text-[11px] font-bold uppercase tracking-widest"
+                >Blog Entries</a
+              >
+            </li>
+            <li class="md:h-full md:border-x border-gray-200">
+              <a
+                href="#footer"
+                class="nav-item block md:flex items-center md:h-full py-3 px-4 md:px-8 text-gray-800 text-[11px] font-bold uppercase tracking-widest"
+                >Contact Us</a
+              >
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <!-- end navbar home section -->
+
+    <!-- start header home section  -->
+
+    <header class="header-home pt-[190px] pb-[100px]">
+      <h2
+        class="text-center text-[32px] md:text-[36px] font-bold text-white mb-10 wow animate__animated animate__zoomIn"
+      >
+        Discover & Book Your Next<br />
+        Great Adventure!
+      </h2>
+      <div
+        class="bg-white w-full max-w-5xl m-auto p-[25px] sm:p-[40px] shadow-lg rounded-sm"
+      >
+        <form action="index.html" method="get">
+          <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-4">
+            <!-- Destination -->
+            <div class="relative md:col-span-1">
+              <i
+                class="fa-solid fa-location-dot text-[24px] text-[#ee5057] absolute left-3 top-[12px]"
+              ></i>
+              <input
+                type="text"
+                name="city"
+                id="inputCity"
+                placeholder="Type your destination..."
+                class="w-full border border-gray-300 bg-gray-50 p-3 pl-12 text-gray-700 placeholder:text-gray-400 focus:border-[#ee5057]"
+              />
+            </div>
+
+            <!-- Check in -->
+            <div class="relative md:col-span-1">
+              <i
+                class="fa-solid fa-calendar text-[24px] text-[#ee5057] absolute left-3 top-[12px]"
+              ></i>
+              <input
+                type="date"
+                name="check-in"
+                id="inputCheckIn"
+                placeholder="Check In"
+                class="w-full border border-gray-300 bg-gray-50 p-3 pl-12 text-gray-700 focus:border-[#ee5057]"
+              />
+            </div>
+
+            <!-- Check out -->
+            <div class="relative md:col-span-1">
+              <i
+                class="fa-solid fa-calendar text-[24px] text-[#ee5057] absolute left-3 top-[12px]"
+              ></i>
+              <input
+                type="date"
+                name="check-out"
+                id="inputCheckOut"
+                placeholder="Check Out"
+                class="w-full border border-gray-300 bg-gray-50 p-3 pl-12 text-gray-700 focus:border-[#ee5057]"
+              />
+            </div>
+          </div>
+
+          <div
+            class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-4 mb-4"
+          >
+            <!-- Adult -->
+            <div class="relative">
+              <i
+                class="fa-solid fa-user text-[24px] text-[#ee5057] absolute left-3 top-[12px]"
+              ></i>
+              <select
+                name="adult"
+                id="adult"
+                class="w-full border border-gray-300 bg-gray-50 p-3 pl-12 text-gray-700 focus:border-[#ee5057] cursor-pointer"
+              >
+                <option value="">Adult</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+              </select>
+            </div>
+
+            <!-- Children -->
+            <div class="relative">
+              <i
+                class="fa-solid fa-child text-[24px] text-[#ee5057] absolute left-3 top-[12px]"
+              ></i>
+              <select
+                name="children"
+                id="children"
+                class="w-full border border-gray-300 bg-gray-50 p-3 pl-12 text-gray-700 focus:border-[#ee5057] cursor-pointer"
+              >
+                <option value="">Children</option>
+                <option value="0">0</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+              </select>
+            </div>
+
+            <!-- Room -->
+            <div class="relative">
+              <i
+                class="fa-solid fa-bed text-[24px] text-[#ee5057] absolute left-3 top-[12px]"
+              ></i>
+              <select
+                name="room"
+                id="room"
+                class="w-full border border-gray-300 bg-gray-50 p-3 pl-12 text-gray-700 focus:border-[#ee5057] cursor-pointer"
+              >
+                <option value="">Room</option>
+                <option value="1">1</option>
+                <option value="2">2</option>
+                <option value="3">3</option>
+                <option value="4">4</option>
+                <option value="5">5</option>
+                <option value="6">6</option>
+                <option value="7">7</option>
+                <option value="8">8</option>
+                <option value="9">9</option>
+                <option value="10">10</option>
+              </select>
+            </div>
+
+            <!-- Submit Button -->
+            <div>
+              <button
+                type="submit"
+                class="w-full h-full bg-[#ee5057] hover:bg-[#d64147] text-white font-semibold p-3 tracking-wider"
+              >
+                Check Availability
+              </button>
+            </div>
+          </div>
+
+          <div
+            class="grid grid-cols-1 md:grid-cols-2 text-center px-1 mt-6 text-[14px]"
+          >
+            <p class="text-gray-600 mb-2 md:mr-auto sm:mb-0">
+              Lorem ipsum dolor sit amet, consectetur adipiscing elit.
+            </p>
+            <a
+              href="#"
+              class="text-[#ee5057] font-semibold hover:underline md:ml-auto"
+              >Need Help?</a
+            >
+          </div>
+        </form>
+      </div>
+    </header>
+
+    <!-- end header home section  -->
+
+    <!-- start newsletter section -->
+    <section
+      class="newsletter-section bg-[#ee5057] relative py-[40px] mb-[60px]"
+    >
+      <div class="w-full m-auto px-4">
+        <div class="text-center">
+          <h2
+            class="text-white text-[32px] md:text-[40px] font-semibold mb-4 sm:tracking-widest leading-tight"
+          >
+            We are here to help you?
+          </h2>
+          <p class="text-white text-[18px] mb-8">
+            Subscribe to get our newsletters
+          </p>
+          <a
+            href="#"
+            class="inline-block border-2 border-white text-white py-[12px] px-[35px] text-[18px] font-semibold uppercase hover:bg-white hover:text-[#ee5057]"
+          >
+            Subscribe Newsletters
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- end newsletter section -->
+
+    <!-- start article section -->
+    <!-- Flowbite Carousel component + card component from bootstrap rewritten with tailwind -->
+    <section class="article-section py-[80px]" id="Portfolio">
+      <div class="w-full max-w-[1200px] m-auto px-4">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+          <div class="lg:col-span-2">
+            <div
+              id="default-carousel"
+              class="relative w-full h-full bg-white"
+              data-carousel="slide"
+            >
+              <!-- Carousel wrapper -->
+              <div class="relative overflow-hidden h-[600px] bg-white">
+                <!-- Item 1 -->
+                <div
+                  class="hidden duration-700 ease-in-out flex items-center justify-center"
+                  data-carousel-item
+                >
+                  <div
+                    class="bg-white border border-gray-200 rounded-lg shadow-md md:w-[90%] w-[70%] max-w-[22rem]"
+                  >
+                    <img
+                      class="rounded-[5px] w-full h-[220px] object-cover"
+                      src="img/img-01.jpg"
+                      alt="Card image cap"
+                    />
+                    <div class="p-6">
+                      <h5
+                        class="mb-3 text-[20px] font-bold tracking-tight text-gray-900 uppercase"
+                      >
+                        Nunc in felis aliquet metus luctus iaculis
+                      </h5>
+                      <p class="mb-5 font-normal text-gray-600 leading-relaxed">
+                        Aliquam ac lacus volutpat, dictum risus at, scelerisque
+                        nulla. Nullam sollicitudin at augue venenatis eleifend.
+                      </p>
+                      <a
+                        href="#"
+                        class="inline-flex items-center px-5 py-2.5 text-sm font-medium text-center text-white bg-[#ee5057] rounded-lg hover:bg-[#d64147]"
+                        >Get More Info.</a
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div
+                  class="hidden duration-700 ease-in-out flex items-center justify-center"
+                  data-carousel-item
+                >
+                  <div
+                    class="bg-white border border-gray-200 rounded-lg shadow-md md:w-[90%] w-[70%] max-w-[22rem]"
+                  >
+                    <img
+                      class="rounded-[5px] w-full h-[220px] object-cover"
+                      src="img/img-02.jpg"
+                      alt="Card image cap"
+                    />
+                    <div class="p-6">
+                      <h5
+                        class="mb-3 text-[20px] font-bold tracking-tight text-gray-900 uppercase"
+                      >
+                        Sed cursus dictum nunc quis molestie
+                      </h5>
+                      <p class="mb-5 font-normal text-gray-600 leading-relaxed">
+                        Pellentesque quis dui sit amet purus scelerisque
+                        eleifend sed ut eros. Morbi viverra blandit massa in
+                        varius. Sed nec ex eu ex tincidunt iaculis.
+                      </p>
+                      <a
+                        href="#"
+                        class="inline-flex items-center px-5 py-2.5 text-sm font-medium text-center text-white bg-[#ee5057] rounded-lg hover:bg-[#d64147]"
+                        >View Detail</a
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div
+                  class="hidden duration-700 ease-in-out flex items-center justify-center"
+                  data-carousel-item
+                >
+                  <div
+                    class="bg-white border border-gray-200 rounded-lg shadow-md md:w-[90%] w-[70%] max-w-[22rem]"
+                  >
+                    <img
+                      class="rounded-[5px] w-full h-[220px] object-cover"
+                      src="img/img-01.jpg"
+                      alt="Card image cap"
+                    />
+                    <div class="p-6">
+                      <h5
+                        class="mb-3 text-[20px] font-bold tracking-tight text-gray-900 uppercase"
+                      >
+                        Eget diam pellentesque interdum ut porta
+                      </h5>
+                      <p class="mb-5 font-normal text-gray-600 leading-relaxed">
+                        Aenean finibus tempor nulla, et maximus nibh dapibus ac.
+                        Duis consequat sed sapien venenatis consequat. Aliquam
+                        ac lacus volutpat.
+                      </p>
+                      <a
+                        href="#"
+                        class="inline-flex items-center px-5 py-2.5 text-sm font-medium text-center text-white bg-[#ee5057] rounded-lg hover:bg-[#d64147]"
+                        >More Info.</a
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div
+                  class="hidden duration-700 ease-in-out flex items-center justify-center"
+                  data-carousel-item
+                >
+                  <div
+                    class="bg-white border border-gray-200 rounded-lg shadow-md md:w-[90%] w-[70%] max-w-[22rem]"
+                  >
+                    <img
+                      class="rounded-[5px] w-full h-[220px] object-cover"
+                      src="img/img-02.jpg"
+                      alt="Card image cap"
+                    />
+                    <div class="p-6">
+                      <h5
+                        class="mb-3 text-[20px] font-bold tracking-tight text-gray-900 uppercase"
+                      >
+                        Lorem ipsum dolor sit amet, consectetur
+                      </h5>
+                      <p class="mb-5 font-normal text-gray-600 leading-relaxed">
+                        Suspendisse molestie sed dui eget faucibus. Duis
+                        accumsan sagittis tortor in ultrices. Praesent tortor
+                        ante, fringilla ac nibh porttitor.
+                      </p>
+                      <a
+                        href="#"
+                        class="inline-flex items-center px-5 py-2.5 text-sm font-medium text-center text-white bg-[#ee5057] rounded-lg hover:bg-[#d64147]"
+                        >Detail Info.</a
+                      >
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Item 5 -->
+                <div
+                  class="hidden duration-700 ease-in-out flex items-center justify-center"
+                  data-carousel-item
+                >
+                  <div
+                    class="bg-white border border-gray-200 rounded-lg shadow-md md:w-[90%] w-[70%] max-w-[22rem]"
+                  >
+                    <img
+                      class="rounded-[5px] w-full h-[220px] object-cover"
+                      src="img/img-01.jpg"
+                      alt="Card image cap"
+                    />
+                    <div class="p-6">
+                      <h5
+                        class="mb-3 text-[20px] font-bold tracking-tight text-gray-900 uppercase"
+                      >
+                        Orci varius natoque penatibus et
+                      </h5>
+                      <p class="mb-5 font-normal text-gray-600 leading-relaxed">
+                        Pellentesque quis dui sit amet purus scelerisque
+                        eleifend sed ut eros. Morbi viverra blandit massa in
+                        varius. Sed nec ex eu ex tincidunt iaculis.
+                      </p>
+                      <a
+                        href="#"
+                        class="inline-flex items-center px-5 py-2.5 text-sm font-medium text-center text-white bg-[#ee5057] rounded-lg hover:bg-[#d64147]"
+                        >Read More</a
+                      >
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <!-- Slider indicators -->
+              <div
+                class="absolute z-30 flex -translate-x-1/2 bottom-5 left-1/2 space-x-3 rtl:space-x-reverse"
+              >
+                <button
+                  type="button"
+                  class="w-3 h-3 rounded-full bg-gray-300 aria-current:bg-[#ee5057]"
+                  aria-current="true"
+                  aria-label="Slide 1"
+                  data-carousel-slide-to="0"
+                ></button>
+                <button
+                  type="button"
+                  class="w-3 h-3 rounded-full bg-gray-300 aria-current:bg-[#ee5057]"
+                  aria-current="false"
+                  aria-label="Slide 2"
+                  data-carousel-slide-to="1"
+                ></button>
+                <button
+                  type="button"
+                  class="w-3 h-3 rounded-full bg-gray-300 aria-current:bg-[#ee5057]"
+                  aria-current="false"
+                  aria-label="Slide 3"
+                  data-carousel-slide-to="2"
+                ></button>
+                <button
+                  type="button"
+                  class="w-3 h-3 rounded-full bg-gray-300 aria-current:bg-[#ee5057]"
+                  aria-current="false"
+                  aria-label="Slide 4"
+                  data-carousel-slide-to="3"
+                ></button>
+                <button
+                  type="button"
+                  class="w-3 h-3 rounded-full bg-gray-300 aria-current:bg-[#ee5057]"
+                  aria-current="false"
+                  aria-label="Slide 5"
+                  data-carousel-slide-to="4"
+                ></button>
+                <button
+                  type="button"
+                  class="w-3 h-3 rounded-full bg-gray-300 aria-current:bg-[#ee5057]"
+                  aria-current="false"
+                  aria-label="Slide 6"
+                  data-carousel-slide-to="5"
+                ></button>
+              </div>
+
+              <!-- Slider controls -->
+              <button
+                type="button"
+                class="absolute top-0 start-0 md:start-20 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
+                data-carousel-prev
+              >
+                <span
+                  class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-black/10 group-hover:bg-black/20 focus:ring-4 focus:ring-black/30"
+                >
+                  <svg
+                    class="w-5 h-5 text-gray-800"
+                    aria-hidden="true"
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="m15 19-7-7 7-7"
+                    />
+                  </svg>
+                  <span class="sr-only">Previous</span>
+                </span>
+              </button>
+              <button
+                type="button"
+                class="absolute top-0 end-0 md:end-20 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none"
+                data-carousel-next
+              >
+                <span
+                  class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-black/10 group-hover:bg-black/20 focus:ring-4 focus:ring-black/30"
+                >
+                  <svg
+                    class="w-5 h-5 text-gray-800"
+                    aria-hidden="true"
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="none"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      stroke="currentColor"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                      stroke-width="2"
+                      d="m9 5 7 7-7 7"
+                    />
+                  </svg>
+                  <span class="sr-only">Next</span>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <div class="col-span-1">
+            <div
+              class="bg-white border border-gray-200 shadow-sm h-full grid grid-cols-1 mr-auto"
+            >
+              <div class="bg-[#ee5057] p-8">
+                <h3 class="text-white text-[24px] font-semibold mb-2">
+                  Recommended Places
+                </h3>
+                <p class="text-white text-[15px] leading-relaxed">
+                  Enamel pin cliche tilde, kitsch and VHS thundercats
+                </p>
+              </div>
+              <div class="p-6 grid grid-cols-1 gap-4 content-center h-full">
+                <!-- Europe  -->
+                <a
+                  href="#"
+                  class="grid grid-cols-3 items-center bg-gray-50 hover:bg-gray-100"
+                >
+                  <div class="col-span-1">
+                    <img
+                      src="img/tn-img-01.jpg"
+                      alt="Image"
+                      class="w-full h-[100px] object-cover"
+                    />
+                  </div>
+                  <div class="col-span-2 p-4">
+                    <h4
+                      class="text-gray-800 text-[16px] font-semibold uppercase tracking-wide"
+                    >
+                      Europe
+                    </h4>
+                  </div>
+                </a>
+                <!-- Asia -->
+                <a
+                  href="#"
+                  class="grid grid-cols-3 items-center bg-gray-50 hover:bg-gray-100"
+                >
+                  <div class="col-span-1">
+                    <img
+                      src="img/tn-img-02.jpg"
+                      alt="Image"
+                      class="w-full h-[100px] object-cover"
+                    />
+                  </div>
+                  <div class="col-span-2 p-4">
+                    <h4
+                      class="text-gray-800 text-[16px] font-semibold uppercase tracking-wide"
+                    >
+                      Asia
+                    </h4>
+                  </div>
+                </a>
+                <!-- Africa -->
+                <a
+                  href="#"
+                  class="grid grid-cols-3 items-center bg-gray-50 hover:bg-gray-100"
+                >
+                  <div class="col-span-1">
+                    <img
+                      src="img/tn-img-03.jpg"
+                      alt="Image"
+                      class="w-full h-[100px] object-cover"
+                    />
+                  </div>
+                  <div class="col-span-2 p-4">
+                    <h4
+                      class="text-gray-800 text-[16px] font-semibold uppercase tracking-wide"
+                    >
+                      Africa
+                    </h4>
+                  </div>
+                </a>
+                <!-- South America -->
+                <a
+                  href="#"
+                  class="grid grid-cols-3 items-center bg-gray-50 hover:bg-gray-100"
+                >
+                  <div class="col-span-1">
+                    <img
+                      src="img/tn-img-04.jpg"
+                      alt="Image"
+                      class="w-full h-[100px] object-cover"
+                    />
+                  </div>
+                  <div class="col-span-2 p-4">
+                    <h4
+                      class="text-gray-800 text-[16px] font-semibold uppercase tracking-wide"
+                    >
+                      South America
+                    </h4>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end article section -->
+
+    <!-- start video section -->
+    <section class="video-section py-[60px]">
+      <div class="w-full max-w-[1200px] m-auto">
+        <div class="relative rounded-lg overflow-hidden">
+          <video controls loop autoplay class="w-full h-full object-cover">
+            <source src="videos/video.mp4" type="video/mp4" />
+            Your browser does not support the video type.
+          </video>
+        </div>
+      </div>
+    </section>
+    <!-- end video section -->
+
+    <!-- start asia section -->
+    <section class="asia-section py-[80px]" id="Blog">
+      <div class="w-full max-w-[1200px] m-auto px-4">
+        <div
+          class="grid grid-cols-1 lg:grid-cols-4 gap-8 lg:gap-12 items-center"
+        >
+          <!-- Title Column -->
+          <div class="lg:col-span-1 text-center lg:text-left">
+            <h2
+              class="text-dark text-[40px] md:text-[50px] font-bold uppercase tracking-widest mb-2"
+            >
+              Asia
+            </h2>
+            <h3 class="text-[#ee5057] text-[24px] md:text-[28px] font-semibold">
+              Singapore
+            </h3>
+          </div>
+
+          <!-- Content Column -->
+          <div class="lg:col-span-3">
+            <div class="bg-transparent p-6 md:p-10 shadow-2xl rounded-sm">
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8 pb-8">
+                <img
+                  src="img/img-03.jpg"
+                  class="w-full h-[200px] md:h-full object-cover md:col-span-1 rounded-sm"
+                />
+                <div class="md:col-span-2">
+                  <h3 class="text-[20px] font-semibold text-[#ee5057] mb-3">
+                    Suspendisse vel est libero sem phasellus ac laoreet
+                  </h3>
+                  <p class="text-gray-600 mb-4">
+                    Vivamus eget tellus ornare, sollicitudin quam id, dictum
+                    nulla. Phasellus finibus rhoncus justo, tempus eleifend
+                    neque dictum ac. Aenean metus leo, consectetur non.
+                    <br /><br />
+                    Etiam aliquam arcu at mauris consectetur scelerisque.
+                    Integer elementum justo in orci facilisis ultricies.
+                    Pellentesque at velit ante. Duis scelerisque metus vel felis
+                    porttitor gravida.
+                  </p>
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8 pb-8">
+                <img
+                  src="img/img-04.jpg"
+                  class="w-full h-[200px] md:h-full object-cover md:col-span-1 rounded-sm"
+                />
+                <div class="md:col-span-2">
+                  <h3 class="text-[20px] font-semibold text-gray-800 mb-3">
+                    Suspendisse vel est libero sem phasellus ac laoreet
+                  </h3>
+                  <p class="text-gray-600 mb-4">
+                    Duis accumsan sagittis tortor in ultrices. Praesent tortor
+                    ante, fringilla ac nibh porttitor, fermentum commodo nulla.
+                  </p>
+                  <a
+                    href="#"
+                    class="inline-block text-[#ee5057] uppercase font-semibold text-[14px] hover:underline"
+                    >Continue reading...</a
+                  >
+                </div>
+              </div>
+
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-8 pb-8">
+                <img
+                  src="img/img-05.jpg"
+                  class="w-full h-[200px] md:h-full object-cover md:col-span-1 rounded-sm"
+                />
+                <div class="md:col-span-2">
+                  <h3 class="text-[20px] font-semibold text-gray-800 mb-3">
+                    Faucibus dolor ligula nisl metus auctor aliquet
+                  </h3>
+                  <p class="text-gray-600 mb-4">
+                    Nunc in felis aliquet metus luctus iaculis vel et nisi.
+                    Nulla venenatis nisl orci, laoreet ultricies massa tristique
+                    id.
+                  </p>
+                  <a
+                    href="#"
+                    class="inline-block text-[#ee5057] uppercase font-semibold text-[14px] hover:underline"
+                    >Continue reading...</a
+                  >
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end asia section -->
+
+    <!-- start location section -->
+    <section class="location-section relative py-[80px]" id="location">
+      <div class="w-full max-w-[1200px] m-auto px-4">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8">
+          <!-- Map Column -->
+          <div class="lg:col-span-7 relative h-[400px] lg:h-auto min-h-[400px]">
+            <div
+              id="google-map"
+              class="absolute w-full h-full bg-gray-200 rounded-sm shadow-md overflow-hidden"
+            >
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7286615.899145391!2d30.8768375!3d26.906099949999998!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x14368976c35c36e9%3A0x2c45a00925c4c444!2sEgypt!5e0!3m2!1sen!2seg!4v1778250910427!5m2!1sen!2seg"
+                class="w-full h-full"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              ></iframe>
+            </div>
+          </div>
+
+          <!-- Form Column -->
+          <div class="lg:col-span-5">
+            <div class="bg-white p-8 md:p-10 shadow-xl rounded-sm h-full">
+              <form
+                action="index.html"
+                method="post"
+                class="grid grid-cols-1 gap-6 h-full content-center"
+              >
+                <input
+                  type="text"
+                  id="contact_name"
+                  name="contact_name"
+                  class="w-full border-b border-gray-300 px-2 py-3 text-gray-700 bg-transparent focus:border-[#ee5057]"
+                  placeholder="Name"
+                  required
+                />
+
+                <input
+                  type="email"
+                  id="contact_email"
+                  name="contact_email"
+                  class="w-full border-b border-gray-300 px-2 py-3 text-gray-700 bg-transparent focus:border-[#ee5057]"
+                  placeholder="Email"
+                  required
+                />
+
+                <input
+                  type="text"
+                  id="contact_subject"
+                  name="contact_subject"
+                  class="w-full border-b border-gray-300 px-2 py-3 text-gray-700 bg-transparent focus:border-[#ee5057]"
+                  placeholder="Subject"
+                  required
+                />
+
+                <textarea
+                  id="contact_message"
+                  name="contact_message"
+                  class="w-full min-h-[150px] border-b border-gray-300 px-2 py-3 text-gray-700 bg-transparent focus:border-[#ee5057] resize-none"
+                  placeholder="Message"
+                  required
+                ></textarea>
+
+                <button
+                  type="submit"
+                  class="mt-4 bg-[#ee5057] hover:bg-[#d64147] text-white font-semibold py-3 px-8 rounded-md uppercase text-sm tracking-wide mr-0 shadow-md hover:shadow-lg"
+                >
+                  Send Message Now
+                </button>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- end location section -->
+
+    <!-- start footer section -->
+    <footer class="bg-gray-50 border-t border-gray-200" id="footer">
+      <div class="m-auto w-full max-w-[1200px] p-4 py-6 lg:py-8">
+        <div class="md:flex md:justify-between">
+          <div class="mb-6 md:mb-0">
+            <a href="index.html" class="flex items-center">
+              <img src="img/logo.png" class="h-7 me-3" alt="Bookli Logo" />
+              <span
+                class="text-gray-900 self-center text-2xl font-extrabold whitespace-nowrap tracking-wide"
+                >Bookli</span
+              >
+            </a>
+            <p class="mt-4 text-gray-500 max-w-sm">
+              Your premium destination for booking the best experiences
+              worldwide. Explore, discover, and travel with ease.
+            </p>
+          </div>
+          <div class="grid grid-cols-2 gap-8 sm:gap-6 sm:grid-cols-3">
+            <div>
+              <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase">
+                Resources
+              </h2>
+              <ul class="text-gray-500 font-medium">
+                <li class="mb-4">
+                  <a href="#" class="hover:text-[#ee5057] hover:underline"
+                    >About Bookli</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="hover:text-[#ee5057] hover:underline"
+                    >Contact Us</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase">
+                Follow us
+              </h2>
+              <ul class="text-gray-500 font-medium">
+                <li class="mb-4">
+                  <a href="#" class="hover:text-[#ee5057] hover:underline"
+                    >Facebook</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="hover:text-[#ee5057] hover:underline"
+                    >Twitter</a
+                  >
+                </li>
+              </ul>
+            </div>
+            <div>
+              <h2 class="mb-6 text-sm font-semibold text-gray-900 uppercase">
+                Legal
+              </h2>
+              <ul class="text-gray-500 font-medium">
+                <li class="mb-4">
+                  <a href="#" class="hover:text-[#ee5057] hover:underline"
+                    >Privacy Policy</a
+                  >
+                </li>
+                <li>
+                  <a href="#" class="hover:text-[#ee5057] hover:underline"
+                    >Terms &amp; Conditions</a
+                  >
+                </li>
+              </ul>
+            </div>
+          </div>
+        </div>
+        <hr class="my-6 border-gray-200 sm:mx-auto lg:my-8" />
+        <div class="sm:flex sm:items-center sm:justify-between">
+          <span class="text-sm text-gray-500 sm:text-center"
+            >© 2026
+            <a href="#" class="hover:text-[#ee5057] hover:underline">Bookli™</a
+            >. All Rights Reserved.
+          </span>
+          <div class="flex mt-4 sm:justify-center sm:mt-0">
+            <a href="#" class="text-gray-400 hover:text-[#ee5057]">
+              <svg
+                class="w-5 h-5"
+                aria-hidden="true"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M13.135 6H15V3h-1.865a4.147 4.147 0 0 0-4.142 4.142V9H7v3h2v9.938h3V12h2.021l.592-3H12V6.591A.6.6 0 0 1 12.592 6h.543Z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+              <span class="sr-only">Facebook page</span>
+            </a>
+            <a href="#" class="text-gray-400 hover:text-[#ee5057] ms-5">
+              <svg
+                class="w-5 h-5"
+                aria-hidden="true"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M13.795 10.533 20.68 2h-3.073l-5.255 6.517L7.69 2H1l7.806 10.91L1.47 22h3.074l5.705-7.07L15.31 22H22l-8.205-11.467Zm-2.38 2.95L9.97 11.464 4.36 3.627h2.31l4.528 6.317 1.443 2.02 6.018 8.409h-2.31l-4.934-6.89Z"
+                />
+              </svg>
+              <span class="sr-only">Twitter page</span>
+            </a>
+            <a href="#" class="text-gray-400 hover:text-[#ee5057] ms-5">
+              <svg
+                class="w-5 h-5"
+                aria-hidden="true"
+                xmlns="http://www.w3.org/2000/svg"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  fill-rule="evenodd"
+                  d="M12.006 2a9.847 9.847 0 0 0-6.484 2.44 10.32 10.32 0 0 0-3.393 6.17 10.48 10.48 0 0 0 1.317 6.955 10.045 10.045 0 0 0 5.4 4.418c.504.095.683-.223.683-.494 0-.245-.01-1.052-.014-1.908-2.78.62-3.366-1.21-3.366-1.21a2.711 2.711 0 0 0-1.11-1.5c-.907-.637.07-.621.07-.621.317.044.62.163.885.346.266.183.487.426.647.71.135.253.318.476.538.655a2.079 2.079 0 0 0 2.37.196c.045-.52.27-1.006.635-1.37-2.219-.259-4.554-1.138-4.554-5.07a4.022 4.022 0 0 1 1.031-2.75 3.77 3.77 0 0 1 .096-2.713s.839-.275 2.749 1.05a9.26 9.26 0 0 1 5.004 0c1.906-1.325 2.74-1.05 2.74-1.05.37.858.406 1.828.101 2.713a4.017 4.017 0 0 1 1.029 2.75c0 3.939-2.339 4.805-4.564 5.058a2.471 2.471 0 0 1 .679 1.897c0 1.372-.012 2.477-.012 2.814 0 .272.18.592.687.492a10.05 10.05 0 0 0 5.388-4.421 10.473 10.473 0 0 0 1.313-6.948 10.32 10.32 0 0 0-3.39-6.165A9.847 9.847 0 0 0 12.007 2Z"
+                  clip-rule="evenodd"
+                />
+              </svg>
+              <span class="sr-only">GitHub account</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- end footer section -->
+
+    <!-- wow js  -->
+    <script src="JS/wow.min.js"></script>
+    <script>
+      new WOW().init();
+    </script>
+
+    <!-- fontawesome js -->
+    <script src="JS/all.min.js"></script>
+
+    <!-- flowbite js -->
+    <script src="JS/flowbite.min.js"></script>
+    
+  </body>
+</html>

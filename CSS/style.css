@@ -1,0 +1,60 @@
+/* start navbar home section */
+.nav-item:hover {
+  background-color: #ee5057;
+}
+
+/* end navbar home section */
+
+
+/* start header home section */
+.header-home {
+  background-image: url('../img/bg-img-1.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height: 515px;
+}
+
+/* end header home section */
+
+/* start newsletter section */
+.newsletter-section::after {
+  content: "";
+  position: absolute;
+  top: 99%;
+  left: 0;
+  width: 100%;
+  height: 90px;
+  background-color: #ee5057;
+  clip-path: polygon(0 0, 100% 0, 50% 60%);
+}
+
+/* end newsletter section */
+
+/* start asia section */
+.asia-section {
+  background-image: url('../img/bg-img-2.jpg');
+  background-size: cover;
+  background-position: center;
+  min-height: 700px;
+}
+
+.asia-section::after {
+  content: "";
+  position: absolute;
+  top: 99%;
+  left: 0;
+  width: 100%;
+  height: 90px;
+  background-color:transparent;
+  clip-path: polygon(0 0, 100% 0, 50% 60%);
+}
+/* end asia section */
+
+/* start location section */
+.location-section {
+  background-image: url('../img/bg-img-3.jpg');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+}
+/* end location section */
